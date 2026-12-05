@@ -87,6 +87,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M703D.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M703D-Intercom-Preamplifier/PINOUTS/M703D.pins.json"
  }
 }
